@@ -15,6 +15,7 @@ import "floating-vue/dist/style.css";
 const app = createApp(App);
 // Set default API url
 const $api = axios.create({
+  baseURL: import.meta.env.BASE_URL || '',
   withCredentials: true,
 });
 app.provide("$api", $api);
